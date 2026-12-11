@@ -9,6 +9,14 @@ git clone https://github.com/rysearle/wes-kao-writing-skill
 cp -r wes-kao-writing-skill/wes-kao-writing ~/.claude/skills/
 ```
 
+### Or ask your agent to install it
+
+Paste this into Claude Code (or any agent that supports skills):
+
+> Install the skill from https://github.com/rysearle/wes-kao-writing-skill: clone the repo and copy the `wes-kao-writing` folder into `~/.claude/skills/` (or `.claude/skills/` in this project if I only want it here). Then confirm it shows up in your skills list.
+
+Restart the session if the skill doesn't appear straight away.
+
 Then ask Claude to "make this tighter", "write an update for leadership", etc.
 
 ## Credit
